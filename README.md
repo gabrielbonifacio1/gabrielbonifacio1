@@ -10,7 +10,7 @@
 ### 🛠️ [SysAdmin-PowerShell-Utils](https://github.com)
 A collection of enterprise automation scripts designed to optimise help-desk workflows, including remote PowerShell system configuration, Active Directory user onboarding from CSV imports and automated local software deployment packages.
 
-### 🖥️ [Home-Lab-Infrastructure](https://github.com)
+### 🖥️ [Homelabs-Linux-Cloud-solutions](https://github.com)
 Documentation, network architecture layouts, and system configuration logs detailing my local Linux Ubuntu environments following documentation to setup NextCloud on Docker container setups, and Tailscale VPN access open-source architecture.
 
 ### 📄 [Technical-Case-Studies](https://github.com)
