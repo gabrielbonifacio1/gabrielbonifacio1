@@ -17,4 +17,4 @@ Documentation, network architecture layouts, and system configuration logs detai
 Detailed architectural breakdowns of real-world freelance web back-end and front-end infrastructure deployments, mapping out custom DNS routing configurations, SSL/TLS security hardening, and hosting optimisations.
 
 ---
-📬 **Let's Connect:** [LinkedIn](https://www.linkedin.com/in/gabriel-b-9aa50b138/)) | [Email](mailto:gab.bonifacio1@gmail.com)
+📬 **Let's Connect:** [LinkedIn](https://www.linkedin.com/in/gabriel-b-9aa50b138/)| [Email](mailto:gab.bonifacio1@gmail.com)
